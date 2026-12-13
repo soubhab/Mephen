@@ -1,0 +1,50 @@
+<html>
+	<head>
+		<title>Mephen Technologies</title>
+		
+		<script type="text/javascript" src="js/jquery-3.5.1.min.js"></script>
+		<!--<script type="text/javascript" src="js/bootstrap.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>-->
+		<script type="text/javascript" src="js/ui_assembly.js"></script>
+	</head>
+	<body>
+		<section style="height: 39px;padding: 30px;background: #1C2833;">
+			<label style="  background-color: #1C2833;color: white;font-size: 40px;">Mephen Technologies</label>
+		</section>
+		<section style="padding: 30px;">
+			<form action="./adminPost.php" method="POST">
+				<table>
+					<input type="hidden" id="loginhddn" name="loginhddn" value="loginhddn">
+					<tr>
+						<td><b>Username :</b></td>
+						<td><input type="text" id="txtUserName" name="txtUserName">
+					</tr>
+					<tr>
+						<td><b>Password :</b></td>
+						<td><input type="password" id="txtPassword" name="txtPassword">
+					</tr>
+					<!--<tr>
+						<td><label for="datas">Display records:</label></td>
+						<td>
+						   <select name="datas" id="datas">
+							<option value="YES">Display existing records.</option>
+							<option value="NO">Display deleted records.</option>
+						  </select>
+						</td>
+					</tr>-->
+					<tr>
+						<td>&nbsp;&nbsp;</td>
+						<td>
+							<input type = "button" onclick = "cancelAdminForm()" value = "Cancel">  
+							<button type="submit" value="Login">Login</button>
+						</td>
+					</tr>
+				</table>
+			</form>
+		</section>
+		<!--<section style="padding: 30px;">
+			<p><a href="./FileUploadMephen.html" target="_blank">Click Here to upload files</a></p>
+			<p><a href="./FileDownloadMephen.php" target="_blank">Click Here to download files</a></p>
+		</section>-->
+	</body>
+</html>

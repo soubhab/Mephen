@@ -1,0 +1,37 @@
+<html>
+	<head>
+		<title>Mephen Technologies</title>
+		<script>
+			function redirect() {
+			  window.location.href = "./adminConsole.php";
+			  return false;
+			}
+		</script>
+	</head>
+	<body>
+		<section style="height: 39px;padding: 30px;background: #1C2833;">
+			<label style="  background-color: #1C2833;color: white;font-size: 40px;">Mephen Technologies</label>
+		<section>
+		<section style="padding: 30px;">
+			<form action="./actionFileupload.php" method="POST" enctype="multipart/form-data">
+			  <table style="border-spacing: 1em 1em">
+				  <tr rows="4" cols="50">
+					<td><b>Choose a file to upload: </b></td>
+					<td><input type="file" id="fileupload" name="fileupload" /></td>
+				  </tr>
+				  <!--<tr rows="4" cols="50">
+					<td><b>Comment: </b></td>
+					<td><textarea id="w3review" name="w3review" rows="4" cols="50">Your comments</textarea></td>
+				  </tr>-->
+				  <tr>
+					<td>&nbsp;&nbsp;</td>
+					<td>
+						<input type="button" id="Go Back" onclick="redirect()" value="Go Back" />
+						<input type="submit" id="submit" name="submit" value="Upload" />
+					</td>
+				  </tr>
+			  </table>
+			</form>
+		</section>
+	<body>
+</html>
